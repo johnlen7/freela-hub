@@ -1,0 +1,1106 @@
+/* ===== IPTV Hub - Enhanced Styles ===== */
+
+:root {
+    --bg-primary: #0a0a0f;
+    --bg-secondary: #12121a;
+    --bg-card: #1a1a24;
+    --text-primary: #ffffff;
+    --text-secondary: #a0a0a0;
+    --accent: #6366F1;
+    --accent-glow: rgba(99, 102, 241, 0.4);
+
+    /* Platform Colors */
+    --netflix: #E50914;
+    --prime: #00A8E1;
+    --disney: #113CCF;
+    --max: #002BE7;
+    --hbo: #5822b4;
+    --paramount: #0064FF;
+    --apple: #555555;
+    --globoplay: #F72B2B;
+    --crunchyroll: #F47521;
+    --spotify: #1DB954;
+
+    --transition: all 0.3s ease;
+    --transition-fast: all 0.15s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* ===== Header ===== */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 3rem;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.95) 0%, rgba(0, 0, 0, 0.7) 50%, transparent 100%);
+    transition: var(--transition);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.logo-icon {
+    font-size: 1.8rem;
+}
+
+.logo-highlight {
+    color: var(--accent);
+}
+
+.header-nav {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-link {
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-weight: 500;
+    transition: var(--transition);
+    position: relative;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--text-primary);
+}
+
+.nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: var(--accent);
+    border-radius: 2px;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.icon-btn {
+    background: none;
+    border: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+    padding: 0.5rem;
+    border-radius: 50%;
+    transition: var(--transition);
+    position: relative;
+}
+
+.icon-btn:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.icon-btn .badge {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: var(--netflix);
+    font-size: 0.6rem;
+    padding: 2px 5px;
+    border-radius: 10px;
+}
+
+.profile-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    background: linear-gradient(135deg, var(--accent), #818cf8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+/* ===== Main Content ===== */
+.main-content {
+    padding-top: 0;
+}
+
+/* ===== Hero Section ===== */
+.hero-section {
+    position: relative;
+    height: 85vh;
+    min-height: 600px;
+    display: flex;
+    align-items: flex-end;
+    padding: 0 3rem 4rem;
+}
+
+.hero-backdrop {
+    position: absolute;
+    inset: 0;
+    background: url('https://image.tmdb.org/t/p/original/xOMo8BRK7PfcJv9JCnx7s5hj0PX.jpg') center/cover;
+}
+
+.hero-backdrop::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, var(--bg-primary) 0%, rgba(10, 10, 15, 0.6) 40%, transparent 70%),
+        linear-gradient(to right, var(--bg-primary) 0%, transparent 50%);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 650px;
+}
+
+.hero-badge {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    margin-bottom: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.hero-platform-badge {
+    height: 24px;
+    margin-bottom: 1rem;
+}
+
+.hero-title {
+    font-family: 'Outfit', sans-serif;
+    font-size: 4rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 20px rgba(0, 0, 0, 0.8);
+    line-height: 1.1;
+}
+
+.hero-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    color: var(--text-secondary);
+    align-items: center;
+}
+
+.hero-meta .rating {
+    color: #FFD700;
+}
+
+.hero-meta .quality {
+    background: var(--accent);
+    padding: 0.2rem 0.6rem;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.hero-description {
+    color: #ccc;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+    font-size: 1.05rem;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+/* ===== Buttons ===== */
+.btn {
+    padding: 0.9rem 2rem;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.btn:focus {
+    outline: 3px solid white;
+    outline-offset: 2px;
+}
+
+.btn-primary {
+    background: var(--accent);
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #5055E0;
+    transform: scale(1.02);
+    box-shadow: 0 0 30px var(--accent-glow);
+}
+
+.btn-secondary {
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+    backdrop-filter: blur(10px);
+}
+
+.btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.25);
+}
+
+.btn-icon {
+    width: 46px;
+    height: 46px;
+    padding: 0;
+    justify-content: center;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    color: white;
+}
+
+.btn-icon:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* Platform-specific buttons */
+.btn-netflix {
+    background: var(--netflix);
+    color: white;
+}
+
+.btn-netflix:hover {
+    background: #c40812;
+    box-shadow: 0 0 30px rgba(229, 9, 20, 0.5);
+}
+
+.btn-prime {
+    background: var(--prime);
+    color: white;
+}
+
+.btn-prime:hover {
+    background: #008ab8;
+    box-shadow: 0 0 30px rgba(0, 168, 225, 0.5);
+}
+
+.btn-disney {
+    background: var(--disney);
+    color: white;
+}
+
+.btn-disney:hover {
+    background: #0e2fa5;
+    box-shadow: 0 0 30px rgba(17, 60, 207, 0.5);
+}
+
+.btn-max {
+    background: var(--max);
+    color: white;
+}
+
+.btn-max:hover {
+    background: #0022b8;
+    box-shadow: 0 0 30px rgba(0, 43, 231, 0.5);
+}
+
+/* ===== Sections ===== */
+.section {
+    padding: 2rem 3rem;
+}
+
+.section-title {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.4rem;
+    margin-bottom: 1.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 600;
+}
+
+.live-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    background: #ff0000;
+    border-radius: 50%;
+    animation: pulse 1.5s infinite;
+    margin-right: 0.5rem;
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        opacity: 1;
+        box-shadow: 0 0 0 0 rgba(255, 0, 0, 0.7);
+    }
+
+    50% {
+        opacity: 0.8;
+        box-shadow: 0 0 0 8px rgba(255, 0, 0, 0);
+    }
+}
+
+/* ===== Platforms Grid - Smart TV App Style (Rectangular) ===== */
+.platforms-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    justify-content: flex-start;
+    padding: 0.5rem 0;
+}
+
+.platform-card {
+    width: 160px;
+    height: 90px;
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: var(--transition);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    border: none;
+}
+
+.platform-card:hover,
+.platform-card:focus {
+    transform: scale(1.15);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+    z-index: 10;
+    outline: 4px solid white;
+}
+
+.platform-card .platform-logo {
+    width: 65%;
+    height: 65%;
+    object-fit: contain;
+    position: relative;
+    z-index: 2;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+.platform-card.fullcover .platform-logo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.platform-initial {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: white;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    text-align: center;
+    padding: 0.5rem;
+}
+
+/* Hide name by default, show on hover below card if needed, 
+   but for Smart TV style the logo IS the name usually. 
+   We will hide it to be cleaner like the reference image. */
+.platform-name {
+    display: none;
+}
+
+/* ===== Carousel ===== */
+.carousel {
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+    padding-bottom: 1rem;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+.carousel::-webkit-scrollbar {
+    display: none;
+}
+
+.content-card {
+    flex: 0 0 180px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.content-card:hover,
+.content-card:focus {
+    transform: scale(1.05);
+}
+
+.content-card:focus {
+    outline: 3px solid white;
+    outline-offset: 2px;
+    border-radius: 12px;
+}
+
+.card-image {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    aspect-ratio: 2/3;
+    margin-bottom: 0.75rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: var(--transition);
+}
+
+.content-card:hover .card-overlay,
+.content-card:focus .card-overlay {
+    opacity: 1;
+}
+
+.play-btn {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: var(--accent);
+    border: none;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: var(--transition);
+}
+
+.play-btn:hover {
+    transform: scale(1.1);
+    background: #5055E0;
+}
+
+.card-badge {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    padding: 0.25rem 0.6rem;
+    border-radius: 4px;
+    font-size: 0.65rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.card-badge.top10 {
+    background: linear-gradient(135deg, #E50914, #831010);
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.rank-number {
+    font-size: 0.9rem;
+    font-weight: 800;
+}
+
+.card-badge.new {
+    background: var(--accent);
+}
+
+.card-badge.anime {
+    background: var(--crunchyroll);
+}
+
+.card-title {
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.card-meta {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+.card-meta .rating {
+    color: #FFD700;
+}
+
+/* Continue Watching Cards */
+.continue-card .card-image {
+    aspect-ratio: 16/9;
+}
+
+.continue-info {
+    position: absolute;
+    bottom: 30px;
+    left: 10px;
+    right: 10px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.75rem;
+}
+
+.progress-bar {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.progress-fill {
+    height: 100%;
+    background: var(--netflix);
+    border-radius: 0 2px 2px 0;
+}
+
+/* ===== Channels Grid ===== */
+.channels-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1rem;
+}
+
+.channel-card {
+    background: var(--bg-card);
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.channel-card:hover,
+.channel-card:focus {
+    transform: scale(1.03);
+    outline: 2px solid white;
+}
+
+.channel-preview {
+    aspect-ratio: 16/9;
+    background: linear-gradient(135deg, var(--bg-secondary), var(--bg-card));
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+}
+
+.live-badge {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+    font-size: 0.65rem;
+    font-weight: 700;
+}
+
+.channel-program {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    text-align: center;
+}
+
+.channel-info {
+    padding: 0.75rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.channel-logo {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+}
+
+.channel-name {
+    font-weight: 500;
+}
+
+/* ===== Platform Panels ===== */
+.platform-panel {
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    overflow-y: auto;
+    transition: var(--transition);
+}
+
+.platform-panel.hidden {
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(20px);
+}
+
+.platform-panel:not(.hidden) {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.platform-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 210;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    padding: 1rem 2rem;
+    background: rgba(0, 0, 0, 0.9);
+    backdrop-filter: blur(10px);
+}
+
+.back-btn {
+    background: rgba(255, 255, 255, 0.1);
+    border: none;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.back-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.platform-logo-header {
+    height: 28px;
+}
+
+.platform-nav {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.platform-nav a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.platform-nav a:hover,
+.platform-nav a.active {
+    color: white;
+}
+
+.platform-content {
+    padding-top: 70px;
+    min-height: 100vh;
+}
+
+/* Platform Themes */
+.netflix-bg {
+    background: #141414;
+}
+
+.prime-bg {
+    background: #0F171E;
+}
+
+.disney-bg {
+    background: #0c111b;
+}
+
+.max-bg {
+    background: #0a0a1f;
+}
+
+.netflix-theme {
+    border-bottom: 2px solid var(--netflix);
+}
+
+.prime-theme {
+    border-bottom: 2px solid var(--prime);
+}
+
+.disney-theme {
+    border-bottom: 2px solid var(--disney);
+}
+
+.max-theme {
+    border-bottom: 2px solid var(--max);
+}
+
+/* Prime Badge */
+.prime-badge {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--prime), #0088bb);
+    padding: 0.3rem 0.8rem;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+/* Disney Brands */
+.disney-brands {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 2rem 3rem;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+.brand-card {
+    width: 100px;
+    height: 80px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: var(--transition);
+    border: 2px solid transparent;
+}
+
+.brand-card:hover,
+.brand-card:focus {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.3);
+    transform: scale(1.05);
+}
+
+.brand-card img {
+    max-width: 60%;
+    max-height: 40px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+    .header {
+        padding: 1rem;
+    }
+
+    .header-nav {
+        display: none;
+    }
+
+    .hero-section {
+        padding: 0 1rem 2rem;
+        height: 70vh;
+    }
+
+    .hero-title {
+        font-size: 2.5rem;
+    }
+
+    .hero-description {
+        display: none;
+    }
+
+    .section {
+        padding: 1.5rem 1rem;
+    }
+
+    .platforms-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 0.75rem;
+    }
+
+    .content-card {
+        flex: 0 0 140px;
+    }
+
+    .platform-nav {
+        display: none;
+    }
+}
+
+/* ===== Animations ===== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.section {
+    animation: fadeIn 0.5s ease forwards;
+}
+
+.section:nth-child(2) {
+    animation-delay: 0.1s;
+}
+
+.section:nth-child(3) {
+    animation-delay: 0.2s;
+}
+
+.section:nth-child(4) {
+    animation-delay: 0.3s;
+}
+
+.section:nth-child(5) {
+    animation-delay: 0.4s;
+}
+
+/* ===== Prime Video Styles ===== */
+.prime-hero .hero-content {
+    max-width: 500px;
+}
+
+.prime-title {
+    font-family: 'Outfit', sans-serif;
+    font-size: 4rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #00d2ff, #00A8E1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-shadow: none;
+    margin-bottom: 0.5rem;
+}
+
+.prime-ranking {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    color: #00d2ff;
+    font-size: 1rem;
+}
+
+.ranking-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    background: #00d2ff;
+    color: #0a0a0f;
+    border-radius: 50%;
+    font-size: 0.75rem;
+    font-weight: bold;
+}
+
+.ranking-text {
+    font-weight: 600;
+}
+
+.prime-cta {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    padding: 1rem 1.25rem;
+    background: rgba(0, 168, 225, 0.2);
+    border-radius: 8px;
+    border: 1px solid rgba(0, 168, 225, 0.3);
+}
+
+.cta-text strong {
+    color: #ffffff;
+    font-size: 1rem;
+}
+
+.cta-text span {
+    color: #00d2ff;
+    font-size: 0.875rem;
+}
+
+.btn-icon-only {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.btn-icon-only:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: scale(1.1);
+}
+
+.prime-subscription {
+    margin-top: 1rem;
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+}
+
+.selected-nav {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 0.4rem 1rem;
+    border-radius: 4px;
+}
+
+/* ===== Slideshow Indicators ===== */
+.slide-indicators {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+    z-index: 10;
+}
+
+.slide-indicator {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.4);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.slide-indicator:hover {
+    background: rgba(255, 255, 255, 0.7);
+    transform: scale(1.2);
+}
+
+.slide-indicator.active {
+    background: #fff;
+    width: 32px;
+    border-radius: 6px;
+}
+
+/* ===== Clean Icon Buttons ===== */
+.btn-icon-circle {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.15);
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    color: #fff;
+    font-size: 1.25rem;
+    font-weight: 300;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+}
+
+.btn-icon-circle:hover {
+    background: rgba(255, 255, 255, 0.25);
+    border-color: #fff;
+    transform: scale(1.1);
+}
+
+/* ===== Disney+ Theme Styles ===== */
+.disney-theme {
+    background: linear-gradient(135deg, #0c1833, #1a237e);
+}
+
+.disney-theme .platform-logo-header {
+    filter: brightness(0) invert(1);
+}
+
+.disney-brands {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px 0;
+    flex-wrap: wrap;
+}
+
+.brand-card {
+    width: 130px;
+    height: 80px;
+    background: transparent;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: bold;
+    color: #fff;
+    overflow: hidden;
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    font-size: 1rem;
+}
+
+.brand-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.brand-card:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: scale(1.05);
+}
+
+/* ===== Max Theme Styles ===== */
+.max-theme {
+    background: linear-gradient(135deg, #002BE7, #001580);
+}
+
+.max-theme .platform-logo-header {
+    filter: brightness(0) invert(1);
+    height: 25px;
+    /* Adjust height if needed for Max logo */
+}

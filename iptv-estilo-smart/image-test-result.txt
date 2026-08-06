@@ -1,0 +1,241 @@
+﻿­ƒöì Testando URLs de imagens...
+
+Ô£à Duna: Parte 2
+Ô£à Oppenheimer
+Ô£à Pobres Criaturas
+Ô£à Wonka
+Ô£à Killer
+Ô£à Napole├úo
+Ô£à Godzilla x Kong
+Ô£à Ghostbusters
+Ô£à Civil War
+ÔØî Kingdom (Status: 404)
+ÔØî Arthur (Status: 404)
+ÔØî Duna: Parte 2 (Timeout)
+Ô£à Immaculate
+ÔØî Oppenheimer (Timeout)
+Ô£à Shogun
+ÔØî Pobres Criaturas (Timeout)
+ÔØî 3 Body Problem (Status: 404)
+ÔØî Wonka (Timeout)
+ÔØî Fallout (Status: 404)
+ÔØî Killer (Timeout)
+ÔØî Ripley (Status: 404)
+ÔØî Napole├úo (Timeout)
+ÔØî True Detective (Status: 404)
+ÔØî Godzilla x Kong (Timeout)
+ÔØî Ghostbusters (Timeout)
+Ô£à Halo
+ÔØî Civil War (Timeout)
+Ô£à Jujutsu Kaisen
+ÔØî Kingdom (Timeout)
+Ô£à Demon Slayer
+ÔØî Arthur (Timeout)
+ÔØî Frieren (Status: 404)
+Ô£à Solo Leveling
+ÔØî Immaculate (Timeout)
+Ô£à Attack on Titan
+ÔØî Shogun (Timeout)
+Ô£à One Piece
+ÔØî 3 Body Problem (Timeout)
+ÔØî Planeta Terra III (Status: 404)
+ÔØî Fallout (Timeout)
+ÔØî O Universo (Status: 404)
+ÔØî Ripley (Timeout)
+ÔØî Cosmos (Status: 404)
+ÔØî True Detective (Timeout)
+ÔØî Nosso Planeta (Status: 404)
+Ô£à A Era dos Rob├┤s
+ÔØî Halo (Timeout)
+Ô£à Kung Fu Panda 4
+ÔØî Jujutsu Kaisen (Timeout)
+ÔØî Demon Slayer (Timeout)
+Ô£à Wish
+ÔØî Frieren (Timeout)
+Ô£à Migration
+ÔØî Solo Leveling (Timeout)
+ÔØî Trolls 3 (Status: 404)
+ÔØî Attack on Titan (Timeout)
+Ô£à Elemental
+ÔØî One Piece (Timeout)
+ÔØî John Wick 4 (Status: 404)
+ÔØî Planeta Terra III (Timeout)
+Ô£à The Beekeeper
+ÔØî O Universo (Timeout)
+Ô£à Rebel Moon
+ÔØî Cosmos (Timeout)
+Ô£à Extraction 2
+ÔØî Nosso Planeta (Timeout)
+ÔØî Gran Turismo (Status: 404)
+ÔØî A Era dos Rob├┤s (Timeout)
+Ô£à A Bailarina
+ÔØî Kung Fu Panda 4 (Timeout)
+Ô£à Cidade de Deus
+Ô£à De Volta ├á A├º├úo
+ÔØî Wish (Timeout)
+Ô£à The Electric State
+ÔØî Migration (Timeout)
+Ô£à O Castelo Animado
+ÔØî Trolls 3 (Timeout)
+ÔØî Elemental (Timeout)
+Ô£à Plankton: O Filme
+ÔØî John Wick 4 (Timeout)
+Ô£à The Witcher: Sereias
+ÔØî The Beekeeper (Timeout)
+Ô£à Meu Amigo Totoro
+ÔØî Rebel Moon (Timeout)
+ÔØî Black Doves (Status: 404)
+ÔØî Extraction 2 (Timeout)
+Ô£à Arcane
+ÔØî Gran Turismo (Timeout)
+ÔØî Outer Banks (Status: 404)
+Ô£à Cobra Kai
+ÔØî A Bailarina (Timeout)
+ÔØî A Diplomata (Status: 404)
+ÔØî Cidade de Deus (Timeout)
+ÔØî Emily em Paris (Status: 404)
+ÔØî De Volta ├á A├º├úo (Timeout)
+ÔØî Reacher (Status: 404)
+ÔØî The Electric State (Timeout)
+ÔØî Citadel: Diana (Status: 404)
+ÔØî O Castelo Animado (Timeout)
+ÔØî The Boys (Status: 404)
+ÔØî Fallout Prime (Status: 404)
+ÔØî Plankton: O Filme (Timeout)
+Ô£à Invincible
+ÔØî The Witcher: Sereias (Timeout)
+ÔØî Jack Ryan (Status: 404)
+ÔØî Meu Amigo Totoro (Timeout)
+Ô£à O Senhor dos An├®is
+ÔØî Black Doves (Timeout)
+ÔØî A Roda do Tempo (Status: 404)
+ÔØî Arcane (Timeout)
+ÔØî Upload (Status: 404)
+ÔØî Outer Banks (Timeout)
+ÔØî Cobra Kai (Timeout)
+ÔØî A Diplomata (Timeout)
+ÔØî Gen V (Status: 404)
+ÔØî Emily em Paris (Timeout)
+ÔØî Reacher (Timeout)
+ÔØî Cabe├ºa de Cuia (Status: 404)
+ÔØî Citadel: Diana (Timeout)
+ÔØî The Boys (Timeout)
+ÔØî Fallout Prime (Timeout)
+ÔØî Maxton Hall (Status: 404)
+ÔØî Invincible (Timeout)
+ÔØî Jack Reacher (Status: 404)
+ÔØî Jack Ryan (Timeout)
+ÔØî O Senhor dos An├®is (Timeout)
+ÔØî A Roda do Tempo (Timeout)
+ÔØî Bullet Train (Status: 404)
+ÔØî Upload (Timeout)
+ÔØî The Gray Man (Status: 404)
+Ô£à The Tomorrow War
+ÔØî Gen V (Timeout)
+Ô£à Without Remorse
+
+==================================================
+­ƒôè Resultado: 39 online, 94 offline
+
+ÔØî Imagens offline:
+   - Kingdom: https://image.tmdb.org/t/p/w500/ieDrhXqBsUHKzCNn9B4kYzscqWP.jpg
+   - Arthur: https://image.tmdb.org/t/p/w500/dqZENchTd7lp5zht7BdlqFao9Ip.jpg
+   - Duna: Parte 2: https://image.tmdb.org/t/p/w500/czembW0Rk1Ke7lCJGahbOhdCuhV.jpg
+   - Oppenheimer: https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg
+   - Pobres Criaturas: https://image.tmdb.org/t/p/w500/kCGlIMHnOm8JPXq3rXM6c5wMxcT.jpg
+   - 3 Body Problem: https://image.tmdb.org/t/p/w500/i89GgElKzH0Mz6sLoI5bsWqlVDe.jpg
+   - Wonka: https://image.tmdb.org/t/p/w500/qhb1qOilapbapxWQn9jtRCMwXJF.jpg
+   - Fallout: https://image.tmdb.org/t/p/w500/AnsSKR4yYjGluobhvjSpBLLwIZ5.jpg
+   - Killer: https://image.tmdb.org/t/p/w500/e7Jvsry47JJQruuezjU2X1Z6J77.jpg
+   - Ripley: https://image.tmdb.org/t/p/w500/hu4CrAQjBunlpd85fqg2hpjPNxs.jpg
+   - Napole├úo: https://image.tmdb.org/t/p/w500/jE5o7y9K6pZtWNNMEw3IdpHuncR.jpg
+   - True Detective: https://image.tmdb.org/t/p/w500/pB6rJrzxQGKZIHJdHHxZJYVkbGb.jpg
+   - Godzilla x Kong: https://image.tmdb.org/t/p/w500/z1p34vh7dEOnLDmyCrlUVLuoDzd.jpg
+   - Ghostbusters: https://image.tmdb.org/t/p/w500/e1J2oNzSBdou01sUvriVuoYp0pJ.jpg
+   - Civil War: https://image.tmdb.org/t/p/w500/sh7Rg8Er3tFcN9BpKIPOMvALgZd.jpg
+   - Kingdom: https://image.tmdb.org/t/p/w500/ieDrhXqBsUHKzCNn9B4kYzscqWP.jpg
+   - Arthur: https://image.tmdb.org/t/p/w500/dqZENchTd7lp5zht7BdlqFao9Ip.jpg
+   - Frieren: https://image.tmdb.org/t/p/w500/dqZENchTd7lp5zht7BdlqFao9Ip.jpg
+   - Immaculate: https://image.tmdb.org/t/p/w500/fdZpvODTX5wwkD0ikZNaClE4AoW.jpg
+   - Shogun: https://image.tmdb.org/t/p/w500/7O4iVfOMQmdCSxhOg1WnzG1AgYT.jpg
+   - 3 Body Problem: https://image.tmdb.org/t/p/w500/i89GgElKzH0Mz6sLoI5bsWqlVDe.jpg
+   - Planeta Terra III: https://image.tmdb.org/t/p/w500/vZxnWnj4xMRCuxiPvwkHL6Ly7sS.jpg
+   - Fallout: https://image.tmdb.org/t/p/w500/AnsSKR4yYjGluobhvjSpBLLwIZ5.jpg
+   - O Universo: https://image.tmdb.org/t/p/w500/5SJ6SEhE8YFBxqhg6SgCJP1ocX0.jpg
+   - Ripley: https://image.tmdb.org/t/p/w500/hu4CrAQjBunlpd85fqg2hpjPNxs.jpg
+   - Cosmos: https://image.tmdb.org/t/p/w500/4WLKDpijgjJVMiAOsmfXYQl6xMt.jpg
+   - True Detective: https://image.tmdb.org/t/p/w500/pB6rJrzxQGKZIHJdHHxZJYVkbGb.jpg
+   - Nosso Planeta: https://image.tmdb.org/t/p/w500/6zLomF8CIYDYpPqfgcNQoopNLhV.jpg
+   - Halo: https://image.tmdb.org/t/p/w500/nJUHX3XL1jMkk8honUZnUmudFb9.jpg
+   - Jujutsu Kaisen: https://image.tmdb.org/t/p/w500/hFWP5HkbVEe40hrXgtCeQxoccHE.jpg
+   - Demon Slayer: https://image.tmdb.org/t/p/w500/xUfRZu2mi8jH6SzQEJGP6tjBuYj.jpg
+   - Frieren: https://image.tmdb.org/t/p/w500/dqZENchTd7lp5zht7BdlqFao9Ip.jpg
+   - Solo Leveling: https://image.tmdb.org/t/p/w500/geCRueV3ElhRTr0xtJuEWJt6dJ1.jpg
+   - Trolls 3: https://image.tmdb.org/t/p/w500/bkpPTZUdq31UGPfTDPb5JmxAYsN.jpg
+   - Attack on Titan: https://image.tmdb.org/t/p/w500/hTP1DtLGFamjfu8WqjnuQdP1n4i.jpg
+   - One Piece: https://image.tmdb.org/t/p/w500/cMD9Ygz11zjJzAovURpO75Qg7rT.jpg
+   - John Wick 4: https://image.tmdb.org/t/p/w500/vZloFAK7NmvMGKE7Q2ycxLlE2EB.jpg
+   - Planeta Terra III: https://image.tmdb.org/t/p/w500/vZxnWnj4xMRCuxiPvwkHL6Ly7sS.jpg
+   - O Universo: https://image.tmdb.org/t/p/w500/5SJ6SEhE8YFBxqhg6SgCJP1ocX0.jpg
+   - Cosmos: https://image.tmdb.org/t/p/w500/4WLKDpijgjJVMiAOsmfXYQl6xMt.jpg
+   - Nosso Planeta: https://image.tmdb.org/t/p/w500/6zLomF8CIYDYpPqfgcNQoopNLhV.jpg
+   - Gran Turismo: https://image.tmdb.org/t/p/w500/51tqzRtKMMZEYUpSYkrUE7v9Tmj.jpg
+   - A Era dos Rob├┤s: https://image.tmdb.org/t/p/w500/2IWouZK4gkgHhJa3oyYuSWfSqbG.jpg
+   - Kung Fu Panda 4: https://image.tmdb.org/t/p/w500/kDp1vUBnMpe8ak4rjgl3cLELqjU.jpg
+   - Wish: https://image.tmdb.org/t/p/w500/AcoVfiv1rrWOmAdpnAMnM56ki19.jpg
+   - Migration: https://image.tmdb.org/t/p/w500/ldfCF9RhR40mppkzmftxapaHeTo.jpg
+   - Trolls 3: https://image.tmdb.org/t/p/w500/bkpPTZUdq31UGPfTDPb5JmxAYsN.jpg
+   - Elemental: https://image.tmdb.org/t/p/w500/4Y1WNkd88JXmGfhtWR7dmDAo1T2.jpg
+   - John Wick 4: https://image.tmdb.org/t/p/w500/vZloFAK7NmvMGKE7Q2ycxLlE2EB.jpg
+   - The Beekeeper: https://image.tmdb.org/t/p/w500/A7EByudX0eOzlkQ2FIbogzyazm2.jpg
+   - Rebel Moon: https://image.tmdb.org/t/p/w500/ui4DrH1cKk2vkHshcUcGt2lKxCm.jpg
+   - Black Doves: https://image.tmdb.org/t/p/w500/dCULGP2LnBL4G2MTMOFHg6ih5sL.jpg
+   - Extraction 2: https://image.tmdb.org/t/p/w500/7gKI9hpEMcZUQpNgKrkDzJpbnNS.jpg
+   - Gran Turismo: https://image.tmdb.org/t/p/w500/51tqzRtKMMZEYUpSYkrUE7v9Tmj.jpg
+   - Outer Banks: https://image.tmdb.org/t/p/w500/ovDgO2LPfwdVHKVXcBYvjhhvYuT.jpg
+   - A Bailarina: https://image.tmdb.org/t/p/w500/zrL3C3YPiuFchLgQVYSlYZyx15G.jpg
+   - A Diplomata: https://image.tmdb.org/t/p/w500/bLJpWKBqQhXQpjnU7BAaT9DLlPr.jpg
+   - Cidade de Deus: https://image.tmdb.org/t/p/w500/gfnXixcGC060QcG6JPxN6AMdVsq.jpg
+   - Emily em Paris: https://image.tmdb.org/t/p/w500/7YxogbMTG9fSUaHjmAdFfURbIED.jpg
+   - De Volta ├á A├º├úo: https://image.tmdb.org/t/p/w500/m4gzzzeYRmrwasrBdJmjhBmjS3U.jpg
+   - Reacher: https://image.tmdb.org/t/p/w500/9thDVqYOrFPIk1yPqF0ooQUD1gB.jpg
+   - The Electric State: https://image.tmdb.org/t/p/w500/1TZ9Er1xEAKizzKKqYVgJIhNkN2.jpg
+   - Citadel: Diana: https://image.tmdb.org/t/p/w500/ai91PDi2AuyI8msSBfxpxj43vpp.jpg
+   - O Castelo Animado: https://image.tmdb.org/t/p/w500/1hTfaEWktMJPxCk5nZNtK7F86C9.jpg
+   - The Boys: https://image.tmdb.org/t/p/w500/stTEycfG9118ZPRvP8HuiRpGReo.jpg
+   - Fallout Prime: https://image.tmdb.org/t/p/w500/AnsSKR4yYjGluobhvjSpBLLwIZ5.jpg
+   - Plankton: O Filme: https://image.tmdb.org/t/p/w500/xODFawcWmxx2vn7rCw3KrdZmtmy.jpg
+   - The Witcher: Sereias: https://image.tmdb.org/t/p/w500/ob2oIUL1gV4pNg7s9oGjNBSI2iF.jpg
+   - Jack Ryan: https://image.tmdb.org/t/p/w500/z2dJYKbZlPvdOqWqQxPjwmOyhLP.jpg
+   - Meu Amigo Totoro: https://image.tmdb.org/t/p/w500/ub3oHcMlMgjNMdAeeJonMTZ8som.jpg
+   - Black Doves: https://image.tmdb.org/t/p/w500/dCULGP2LnBL4G2MTMOFHg6ih5sL.jpg
+   - A Roda do Tempo: https://image.tmdb.org/t/p/w500/mpgDeLhl8HbhI03XLB7iKO6zEPG.jpg
+   - Arcane: https://image.tmdb.org/t/p/w500/fqldf2t8ztc9aiwn3k6mlX3tvRT.jpg
+   - Upload: https://image.tmdb.org/t/p/w500/7SSMVgRjjUVreBM0JD8ojt1Dv5m.jpg
+   - Outer Banks: https://image.tmdb.org/t/p/w500/ovDgO2LPfwdVHKVXcBYvjhhvYuT.jpg
+   - Cobra Kai: https://image.tmdb.org/t/p/w500/6GDW4EsgsXlYrL1ASb5eCHQK4er.jpg
+   - A Diplomata: https://image.tmdb.org/t/p/w500/bLJpWKBqQhXQpjnU7BAaT9DLlPr.jpg
+   - Gen V: https://image.tmdb.org/t/p/w500/uuot1N5AgZ7xRCKgm4ZCwD34EC8.jpg
+   - Emily em Paris: https://image.tmdb.org/t/p/w500/7YxogbMTG9fSUaHjmAdFfURbIED.jpg
+   - Reacher: https://image.tmdb.org/t/p/w500/9thDVqYOrFPIk1yPqF0ooQUD1gB.jpg
+   - Cabe├ºa de Cuia: https://image.tmdb.org/t/p/w500/tNpJpRfBFqNQGMQFQgv3LzAFLv.jpg
+   - Citadel: Diana: https://image.tmdb.org/t/p/w500/ai91PDi2AuyI8msSBfxpxj43vpp.jpg
+   - The Boys: https://image.tmdb.org/t/p/w500/stTEycfG9118ZPRvP8HuiRpGReo.jpg
+   - Fallout Prime: https://image.tmdb.org/t/p/w500/AnsSKR4yYjGluobhvjSpBLLwIZ5.jpg
+   - Maxton Hall: https://image.tmdb.org/t/p/w500/tEdqjFBRyJxwB8wD0mAZJ72kH4n.jpg
+   - Invincible: https://image.tmdb.org/t/p/w500/yDWJYRAwMNKbIYT8ZB33qy84uzO.jpg
+   - Jack Reacher: https://image.tmdb.org/t/p/w500/IfB9hy4JH1eH6HEfIgIGORXi5h.jpg
+   - Jack Ryan: https://image.tmdb.org/t/p/w500/z2dJYKbZlPvdOqWqQxPjwmOyhLP.jpg
+   - O Senhor dos An├®is: https://image.tmdb.org/t/p/w500/mYLOqiStMxDK3fYZFirgrMt8z5d.jpg
+   - A Roda do Tempo: https://image.tmdb.org/t/p/w500/mpgDeLhl8HbhI03XLB7iKO6zEPG.jpg
+   - Bullet Train: https://image.tmdb.org/t/p/w500/j8szC8OPR3XNR2CkwNWVWldP27d.jpg
+   - Upload: https://image.tmdb.org/t/p/w500/7SSMVgRjjUVreBM0JD8ojt1Dv5m.jpg
+   - The Gray Man: https://image.tmdb.org/t/p/w500/8cXbitsS6dWQ5gfMTZdorpW5Por.jpg
+   - Gen V: https://image.tmdb.org/t/p/w500/uuot1N5AgZ7xRCKgm4ZCwD34EC8.jpg
+ÔØî Cabe├ºa de Cuia (Timeout)
+ÔØî Maxton Hall (Timeout)
+ÔØî Jack Reacher (Timeout)
+ÔØî Bullet Train (Timeout)
+ÔØî The Gray Man (Timeout)
+ÔØî The Tomorrow War (Timeout)
+ÔØî Without Remorse (Timeout)

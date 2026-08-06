@@ -1,0 +1,8 @@
+version: '3.8'
+
+services:
+  iptv-hub:
+    build: .
+    ports:
+      - "80:80"
+    restart: unless-stopped

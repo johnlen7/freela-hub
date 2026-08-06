@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPTV Hub - Super App de Streaming</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+    <div id="app">
+        <!-- Header -->
+        <header class="header" id="main-header">
+            <div class="header-left">
+                <div class="logo" id="home-btn">
+                    <span class="logo-icon">📺</span>
+                    <span class="logo-text">IPTV<span class="logo-highlight">Hub</span></span>
+                </div>
+            </div>
+            <nav class="header-nav">
+                <a href="#" class="nav-link active">Início</a>
+                <a href="#" class="nav-link">Filmes</a>
+                <a href="#" class="nav-link">Séries</a>
+                <a href="#" class="nav-link">Ao Vivo</a>
+                <a href="#" class="nav-link">Minha Lista</a>
+            </nav>
+            <div class="header-right">
+                <button class="icon-btn" title="Buscar">🔍</button>
+                <button class="icon-btn" title="Notificações">🔔<span class="badge">3</span></button>
+                <div class="profile-avatar">👤</div>
+            </div>
+        </header>
+
+        <!-- Main Dashboard -->
+        <main class="main-content" id="dashboard">
+            <!-- Hero with Slideshow -->
+            <section class="hero-section">
+                <div class="hero-backdrop"
+                    style="background-image: url('https://image.tmdb.org/t/p/original/xOMo8BRK7PfcJv9JCnx7s5hj0PX.jpg')">
+                </div>
+                <div class="hero-content">
+                    <div class="hero-badge">🔥 Em Alta</div>
+                    <h1 class="hero-title">Duna: Parte Dois</h1>
+                    <p class="hero-meta">
+                        <span class="rating">★ 8.8</span>
+                        <span>2024</span>
+                        <span>2h 46min</span>
+                        <span class="quality">4K HDR</span>
+                    </p>
+                    <p class="hero-description">Paul Atreides se une aos Fremen enquanto busca vingança contra os
+                        conspiradores que destruíram sua família.</p>
+                    <div class="hero-actions">
+                        <button class="btn btn-primary">▶ Assistir</button>
+                        <button class="btn btn-secondary">ℹ️ Mais Info</button>
+                        <button class="btn btn-icon">➕</button>
+                    </div>
+                </div>
+                <div class="slide-indicators">
+                    <span class="slide-indicator active" onclick="goToSlide(0)"></span>
+                    <span class="slide-indicator" onclick="goToSlide(1)"></span>
+                    <span class="slide-indicator" onclick="goToSlide(2)"></span>
+                </div>
+            </section>
+
+            <!-- Platforms -->
+            <section class="section">
+                <h2 class="section-title">🎬 Plataformas de Streaming</h2>
+                <div class="platforms-grid" id="platforms"></div>
+            </section>
+
+            <!-- Continue Watching -->
+            <section class="section">
+                <h2 class="section-title">▶️ Continuar Assistindo</h2>
+                <div class="carousel" id="continue"></div>
+            </section>
+
+            <!-- Trending -->
+            <section class="section">
+                <h2 class="section-title">🔥 Top 10 Hoje</h2>
+                <div class="carousel" id="trending"></div>
+            </section>
+
+            <!-- New Releases -->
+            <section class="section">
+                <h2 class="section-title">🆕 Lançamentos</h2>
+                <div class="carousel" id="releases"></div>
+            </section>
+
+            <!-- Series -->
+            <section class="section">
+                <h2 class="section-title">📺 Séries Populares</h2>
+                <div class="carousel" id="series"></div>
+            </section>
+
+            <!-- Anime -->
+            <section class="section">
+                <h2 class="section-title">🎌 Animes</h2>
+                <div class="carousel" id="anime"></div>
+            </section>
+
+            <!-- Documentaries -->
+            <section class="section">
+                <h2 class="section-title">🎥 Documentários</h2>
+                <div class="carousel" id="docs"></div>
+            </section>
+
+            <!-- Kids -->
+            <section class="section">
+                <h2 class="section-title">👶 Para Crianças</h2>
+                <div class="carousel" id="kids"></div>
+            </section>
+
+            <!-- Action -->
+            <section class="section">
+                <h2 class="section-title">💥 Ação</h2>
+                <div class="carousel" id="action"></div>
+            </section>
+
+            <!-- Live -->
+            <section class="section">
+                <h2 class="section-title"><span class="live-dot"></span> Canais ao Vivo</h2>
+                <div class="channels-grid" id="channels"></div>
+            </section>
+        </main>
+
+        <!-- Movies Page -->
+        <main class="main-content hidden" id="movies-page">
+            <section class="section" style="padding-top: 100px;">
+                <h1 class="section-title">🎬 Filmes</h1>
+                <h2 class="section-title">Ação e Aventura</h2>
+                <div class="carousel" id="movies-action"></div>
+            </section>
+        </main>
+
+        <!-- Series Page -->
+        <main class="main-content hidden" id="series-page">
+            <section class="section" style="padding-top: 100px;">
+                <h1 class="section-title">📺 Séries</h1>
+                <h2 class="section-title">Em Alta</h2>
+                <div class="carousel" id="series-top"></div>
+            </section>
+        </main>
+
+        <!-- Live Page -->
+        <main class="main-content hidden" id="live-page">
+            <section class="section" style="padding-top: 100px;">
+                <h1 class="section-title">🔴 TV Ao Vivo</h1>
+                <div class="channels-grid" id="live-channels-grid"></div>
+            </section>
+        </main>
+
+        <!-- My List Page -->
+        <main class="main-content hidden" id="mylist-page">
+            <section class="section" style="padding-top: 100px;">
+                <h1 class="section-title">➕ Minha Lista</h1>
+                <div class="carousel" id="my-list-grid" style="flex-wrap: wrap;"></div>
+            </section>
+        </main>
+
+        <!-- Netflix Panel -->
+        <main class="platform-panel hidden" id="netflix-panel" data-platform="netflix">
+            <header class="platform-header netflix-theme">
+                <button class="back-btn" onclick="closePlatform()">← Voltar</button>
+                <img src="https://cdn.simpleicons.org/netflix/E50914" alt="Netflix" class="platform-logo-header">
+                <nav class="platform-nav">
+                    <a href="#" class="active">Início</a>
+                    <a href="#">Séries</a>
+                    <a href="#">Filmes</a>
+                    <a href="#">Bombando</a>
+                    <a href="#">Minha Lista</a>
+                </nav>
+            </header>
+            <div class="platform-content netflix-bg">
+                <section class="hero-section netflix-hero">
+                    <div class="hero-backdrop"
+                        style="background-image: url('https://image.tmdb.org/t/p/original/oaGvjB0DvdhXhOAuADfHb261ZHa.jpg')">
+                    </div>
+                    <div class="hero-content">
+                        <img src="https://cdn.simpleicons.org/netflix/E50914" class="hero-platform-badge" alt="">
+                        <h1 class="hero-title">Round 6 (Squid Game)</h1>
+                        <p class="hero-meta"><span class="rating">★ 8.0</span> • 2 Temporadas • Suspense</p>
+                        <p class="hero-description">Centenas de jogadores falidos aceitam um convite para competir em
+                            jogos infantis com consequências mortais.</p>
+                        <div class="hero-actions">
+                            <button class="btn btn-netflix">▶ Assistir</button>
+                            <button class="btn btn-secondary">ℹ️ Mais Info</button>
+                        </div>
+                    </div>
+                </section>
+                <section class="section">
+                    <h2 class="section-title">▶ Continuar Assistindo como Você</h2>
+                    <div class="carousel" id="netflix-continue"></div>
+                </section>
+                <section class="section">
+                    <h2 class="section-title">🔥 Top 10 no Brasil</h2>
+                    <div class="carousel" id="netflix-top10"></div>
+                </section>
+                <section class="section">
+                    <h2 class="section-title">⭐ Originais Netflix</h2>
+                    <div class="carousel" id="netflix-originals"></div>
+                </section>
+                <section class="section">
+                    <h2 class="section-title">🎬 Séries Dramáticas</h2>
+                    <div class="carousel" id="netflix-drama"></div>
+                </section>
+                <section class="section">
+                    <h2 class="section-title">🔪 Séries de Suspense</h2>
+                    <div class="carousel" id="netflix-thriller"></div>
+                </section>
+                <section class="section">
+                    <h2 class="section-title">😂 Comédia</h2>
+                    <div class="carousel" id="netflix-comedy"></div>
+                </section>
+                <section class="section">
+                    <h2 class="section-title">🌍 Internacional</h2>
+                    <div class="carousel" id="netflix-intl"></div>
+                </section>
+                <section class="section">
+                    <h2 class="section-title">💥 Filmes de Ação</h2>
+                    <div class="carousel" id="netflix-action"></div>
+                </section>
+            </div>
+        </main>
+
+        <!-- Prime Video Panel -->
+        <main class="platform-panel hidden" id="prime-panel" data-platform="prime">
+            <header class="platform-header prime-theme">
+                <button class="back-btn" onclick="closePlatform()">← Voltar</button>
+                <img src="logos/primevideo.png" alt="Prime Video" class="platform-logo-header">
+                <nav class="platform-nav">
+                    <a href="#" class="active">Início</a>
+                    <a href="#" class="selected-nav">Filmes</a>
+                    <a href="#">Séries</a>
+                    <a href="#">Esportes</a>
+                    <a href="#">TV ao vivo</a>
+                </nav>
+            </header>
+            <div class="platform-content prime-bg">
+                <section class="hero-section prime-hero">
+                    <div class="hero-backdrop"
+                        style="background-image: url('https://image.tmdb.org/t/p/original/cIgHBLTMbcIkS0yvIrUUVVKLdOz.jpg')">
+                    </div>
+                    <div class="hero-content">
+                        <h1 class="hero-title prime-title">Fallout</h1>
+                        <div class="prime-ranking">
+                            <span class="ranking-icon">✓</span> <span class="ranking-text">#1 no Brasil</span>
+                        </div>
+                        <p class="hero-description">Em um futuro pós-apocalíptico, habitantes dos Vaults são forçados a
+                            retornar à superfície...</p>
+                        <div class="hero-actions">
+                            <button class="btn btn-prime">▶ Assistir</button>
+                            <button class="btn btn-icon-circle" title="Adicionar">+</button>
+                            <button class="btn btn-icon-circle" title="Mais Info">i</button>
+                        </div>
+                    </div>
+                </section>
+                <section class="section">
+                    <h2 class="section-title">Recomendações de filmes</h2>
+                    <div class="carousel" id="prime-included"></div>
+                </section>
+                <section class="section">
+                    <h2 class="section-title">Amazon Originals</h2>
+                    <div class="carousel" id="prime-originals"></div>
+                </section>
+                <section class="section">
+                    <h2 class="section-title">Ação e Aventura</h2>
+                    <div class="carousel" id="prime-action"></div>
+                </section>
+            </div>
+        </main>
+
+        <!-- Disney+ Panel -->
+        <main class="platform-panel hidden" id="disney-panel" data-platform="disney">
+            <header class="platform-header disney-theme">
+                <button class="back-btn" onclick="closePlatform()">← Voltar</button>
+                <img src="logos/disney.png" alt="Disney+" class="platform-logo-header">
+                <nav class="platform-nav">
+                    <a href="#" class="active">Início</a>
+                    <a href="#">Disney</a>
+                    <a href="#">Pixar</a>
+                    <a href="#">Marvel</a>
+                    <a href="#">Star Wars</a>
+                    <a href="#">National Geographic</a>
+                </nav>
+            </header>
+            <div class="platform-content disney-bg">
+                <section class="hero-section">
+                    <div class="hero-backdrop"
+                        style="background-image: url('https://image.tmdb.org/t/p/original/pWsD91G2R1Da3AKM3ymr3UoIfRb.jpg')">
+                    </div>
+                    <div class="hero-content">
+                        <h1 class="hero-title">Shogun</h1>
+                        <p class="hero-meta"><span class="rating">★ 8.9</span> • 1 Temporada • Drama Histórico</p>
+                        <p class="hero-description">Um naufrágio leva um marinheiro inglês ao Japão feudal, onde se
+                            envolve nas batalhas pelo poder.</p>
+                        <div class="hero-actions">
+                            <button class="btn btn-disney">▶ Assistir</button>
+                            <button class="btn btn-secondary">ℹ️ Mais Info</button>
+                        </div>
+                    </div>
+                </section>
+                <div class="disney-brands">
+                    <div class="brand-card" tabindex="0">
+                        <img src="logos/brand-disney.png" alt="Disney" class="brand-logo">
+                    </div>
+                    <div class="brand-card" tabindex="0">
+                        <img src="logos/brand-pixar.png" alt="Pixar" class="brand-logo">
+                    </div>
+                    <div class="brand-card" tabindex="0">
+                        <img src="logos/brand-marvel.png" alt="Marvel" class="brand-logo">
+                    </div>
+                    <div class="brand-card" tabindex="0">
+                        <img src="logos/brand-starwars.png" alt="Star Wars" class="brand-logo">
+                    </div>
+                    <div class="brand-card" tabindex="0">
+                        <img src="logos/brand-natgeo.png" alt="NatGeo" class="brand-logo">
+                    </div>
+                </div>
+                <section class="section">
+                    <h2 class="section-title">Recomendados</h2>
+                    <div class="carousel" id="disney-recommended"></div>
+                </section>
+                <section class="section">
+                    <h2 class="section-title">🦸 Marvel</h2>
+                    <div class="carousel" id="disney-marvel"></div>
+                </section>
+                <section class="section">
+                    <h2 class="section-title">⚔️ Star Wars</h2>
+                    <div class="carousel" id="disney-starwars"></div>
+                </section>
+            </div>
+        </main>
+
+        <!-- HBO Max Panel -->
+        <main class="platform-panel hidden" id="max-panel" data-platform="max">
+            <header class="platform-header max-theme">
+                <button class="back-btn" onclick="closePlatform()">← Voltar</button>
+                <img src="logos/max.png" alt="Max" class="platform-logo-header">
+                <nav class="platform-nav">
+                    <a href="#" class="active">Início</a>
+                    <a href="#">Séries</a>
+                    <a href="#">Filmes</a>
+                    <a href="#">DC</a>
+                    <a href="#">Harry Potter</a>
+                </nav>
+            </header>
+            <div class="platform-content max-bg">
+                <section class="hero-section">
+                    <div class="hero-backdrop"
+                        style="background-image: url('https://image.tmdb.org/t/p/original/etj8E2o0Bud0HkONVQPjyCkIvpv.jpg')">
+                    </div>
+                    <div class="hero-content">
+                        <h1 class="hero-title">The Last of Us</h1>
+                        <p class="hero-meta"><span class="rating">★ 8.8</span> • 2 Temporadas • Drama</p>
+                        <p class="hero-description">Vinte anos após a destruição da civilização moderna, Joel é
+                            contratado para transportar Ellie para fora de uma zona de quarentena.</p>
+                        <div class="hero-actions">
+                            <button class="btn btn-max">▶ Assistir</button>
+                            <button class="btn btn-secondary">ℹ️ Mais Info</button>
+                        </div>
+                    </div>
+                </section>
+                <section class="section">
+                    <h2 class="section-title">🦇 Universo DC</h2>
+                    <div class="carousel" id="max-dc"></div>
+                </section>
+                <section class="section">
+                    <h2 class="section-title">⚡ Harry Potter</h2>
+                    <div class="carousel" id="max-hp"></div>
+                </section>
+            </div>
+        </main>
+    </div>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
